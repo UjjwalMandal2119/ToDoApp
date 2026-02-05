@@ -1,5 +1,5 @@
 import React from 'react'
-import Todo from './components/CSS/Todo'
+import Todo from './components/pages/Todo'
 
 const App = () => {
   return (
